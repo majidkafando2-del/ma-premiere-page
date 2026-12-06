@@ -1,0 +1,18 @@
+h1{color:red;}
+body{font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+margin: 20px;
+text-align: center;
+}
+
+h2{color: blue;
+}
+li{color: darkgreen;
+}
+a{color: orange;
+}
+a:hover{color: darkorange;
+text-decoration: underline;
+}
+img{border-radius: 50%;
+}
