@@ -1,4 +1,7 @@
-h1{color:red;}
+h1{color:red;
+font-size:  2rem; ;
+margin-bottom:20px ;
+}
 body{font-family: Arial, sans-serif;
 margin: 20px auto;
 text-align: center;
@@ -31,4 +34,11 @@ img{border-radius: 50%;
 ul{list-style: none;
     padding: 0;
 }
-html{background-color: #e8eef5;}
+html{background-color: #e8eef5;
+}
+li:hover{background-color: blue;
+color: white;
+transform:scale(1.1);
+}
+li{transition: 0,3s;
+}
